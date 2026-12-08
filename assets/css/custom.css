@@ -1082,3 +1082,54 @@ h2 {
 .social-link svg {
   flex-shrink: 0;
 }
+/* --- Premiações ------------------------------------------- */
+.premio-categoria {
+  color: var(--navy);
+  margin: 2rem 0 0.75rem;
+}
+
+.premios-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+}
+
+.premio-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+}
+
+.premio-card.premio-melhor {
+  border-left-color: var(--gold);
+  background: #fffbf0;
+}
+
+.premio-tipo {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+.premio-melhor .premio-tipo { color: var(--gold); }
+
+.premio-card h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  color: var(--navy);
+  line-height: 1.35;
+}
+
+.premio-autores {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.premio-inst { font-weight: 600; }

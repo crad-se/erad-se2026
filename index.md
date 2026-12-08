@@ -30,6 +30,12 @@ de {{ site.event.datas }}, nas instalações da {{ site.event.instituicao }}.
   </ul>
 </div>
 
+## 🏆 Premiações
+
+Confira os trabalhos premiados no Concurso de TCC e no Fórum de Iniciação Científica da {{ site.event.sigla }}.
+
+<a href="{{ '/premiacoes' | relative_url }}" class="btn">Ver trabalhos premiados</a>
+
 ## Datas importantes
 
 <div class="dates-grid">
